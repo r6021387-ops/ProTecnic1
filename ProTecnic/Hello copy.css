@@ -1,0 +1,238 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    
+}
+.container {
+    width: 1200px;
+    margin-left: 150px;
+    margin-right: 150px;
+
+}
+.header{
+    width: 100%;
+    background-color:rgb(231, 229, 229);
+    padding: 25px ;
+}
+.Logo{
+    font-family:"Archivo Black", sans-serif;
+    font-size: 36px;
+    color:rgb(160, 1, 1);
+    margin-right: 700px;
+}
+.header-nav{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-left: 300px;
+
+}
+.header-nav__link{
+color:black; 
+transition: 0.3s ease-in-out; 
+}
+.header-flex{
+    display: flex;
+    align-items: center;
+
+}
+.header-nav__link:hover{
+color:rgb(160, 1, 1);  
+}
+.image{
+    margin-right: 10px;
+}
+
+
+.home{
+    background-color:rgb(37, 37, 35);
+    position: center;
+    height: 330px;
+    width: 800px;
+
+
+    align-items: center;
+    justify-self: center;
+    margin-top: 100px;
+    border-radius: 25px;
+}
+.home-text{
+    color:white;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 10px;
+    padding-top: 50px;
+    
+}
+
+.dude3{
+    background-color: rgb(255, 255, 255);
+    border-color:rgb(160, 1, 1) ;
+    border-style: solid;
+    
+    border-radius: 15px;
+    height: 500px;
+    width: 600px;
+    margin-left: 0px;
+    list-style: none;
+    margin-top: 150px;
+}
+.hehe{
+        display:flex;
+
+    margin-left: 340px;
+}
+
+.yu{
+    display: flex;
+
+    margin-left: 870px;
+    list-style: none;
+    margin-top: 200px;
+    font-size: 50px;
+    color: black;
+}
+.b1{
+    margin-right: 80px;
+    color: rgb(160, 1, 1);
+    border-radius: 10px;
+    border-style: solid;
+    border-color:rgb(160, 1, 1) ;
+    width: 10px;
+    height: 40px;
+}
+.b2{
+    margin-right: 10px;
+    color: rgb(160, 1, 1);
+    border-radius: 10px;
+    border-style: solid;
+    border-color:white ;
+    transition: 0.3s ease-in-out;
+}
+.b2:hover{
+border-color:rgb(160, 1, 1) ; 
+color: rgb(160, 1, 1); 
+}
+
+.sh{
+    width: 1200;
+    height: 300px;
+    background-color: rgb(37, 37, 35);
+    margin-top: 80px;
+}
+
+.conteiner-form{
+    display: flex;
+margin-left: -280px;
+
+
+}
+.bt{
+    height: 35px;
+    width: 50px;
+    margin-top: 9px;
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+    border-color: rgb(160, 1, 1);
+    font-size: 15px;
+    border-radius: 10px;
+    transition: 0.2s ease-in-out;
+}
+.bt:hover{
+color:rgb(255, 255, 255); 
+background-color: rgb(160, 1, 1); 
+}
+.hippo{
+    margin-left: 0px;
+    font-size: 20px;
+    margin-top: 20px;
+    color: black;
+    transition: 0.3s ease-in-out;
+}
+.hippo:hover{
+    color: rgb(160, 1, 1);
+}
+.gg{
+    height: 350px;
+    width: 300px;
+    margin-top: 10px;
+}
+
+.kk{
+        list-style: none;
+}
+
+
+
+
+
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .favorites-container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 10px;
+    }
+
+    .favorite-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      padding: 15px;
+      margin-top: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .favorite-item span {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .remove-btn {
+      background: crimson;
+      border: none;
+      padding: 8px 15px;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .remove-btn:hover {
+      background: darkred;
+    }
+
+    .rf{
+        margin-left: 880px;
+        margin-top: 50px;
+        font-size: 30px;
+    }

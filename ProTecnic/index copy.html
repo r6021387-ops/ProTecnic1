@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Избранное</title>
+  <link rel="stylesheet" href="Hello copy 3.css">
+  <script defer src="favorite.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-flex">
+            <a href="https://youtu.be/dQw4w9WgXcQ?si=wdvlxp56J4Scg3Uz" class="Logo">ProTecnic</a>
+        
+                
+                <ul class="header-nav">
+
+                <li class="header-nav__item">
+                    <a href="index.html" class="header-nav__link">главная</a>
+                </li>
+                <li class="header-nav__item">
+                    <a href="index copy.html" class="header-nav__link">избранное</a>
+                </li>
+                 <li class="header-nav__item">
+                    <a href="" class="header-nav__link">войти</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="loa">
+<img src="" >
+    </div>
+
+<div class="container">
+  <h2>Избранные товары</h2>
+  <div id="favorite-list" class="cards"></div>
+  <h3 class="TP">Итоговая цена: <span id="total-price" class="TPR">0</span> тг  <button class="buy">Купить</button></h3>
+</div>
+
+
+    <main>
+        <div class="sh">
+
+<!-- Модальное окно для оплаты -->
+<div id="cardModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3 class="POI">Введите данные для оформления заказа</h3>
+    <form id="cardForm">
+      <input type="text" placeholder="Ваше имя" required>
+      <input type="text" placeholder="Адрес доставки" required>
+      <input type="text" placeholder="Номер карты" maxlength="19" required>
+      <input type="text" placeholder="Срок действия (MM/YY)" maxlength="5" required>
+      <input type="text" placeholder="CVV" maxlength="3" required>
+      <button type="submit">Оплатить</button>
+    </form>
+  </div>
+</div>
+        <div class="sn"></div>
+<!-- Модальное окно для оплаты -->
+
+</body>
+</html>
